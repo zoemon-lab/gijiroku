@@ -1,0 +1,27 @@
+{
+  "name": "ギジロク｜会議の議事録（決定事項・担当・期限）",
+  "short_name": "ギジロク",
+  "description": "会議：種類（職員会議・学年会・教科会・委員会など、いつもの議題と参加者をひな形に）、日時・場所・司会・記録、出席者（名簿からタップ）と欠席者。議題：予定時間（分）、話し合いのメモ、決定事項（いくつでも）、仕事（内容・担当・期限）。会議中モー",
+  "id": "/gijiroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#475569",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
